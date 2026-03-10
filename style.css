@@ -1,0 +1,21 @@
+.container{
+    width: 250px;
+    height: 250px;
+    border: 2px solid black;
+    background-image: url(assets/IMG_20221226_103238_022.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-radius: 20px;
+}
+
+.para1{
+    color: white;
+    margin: 0;          
+    opacity: 0;
+    transition: all 1s linear;
+}
+
+.container:hover>.para1{
+    opacity: 1;
+}
